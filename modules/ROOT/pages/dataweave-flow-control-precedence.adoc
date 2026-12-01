@@ -60,9 +60,9 @@ xref:dataweave-cookbook-remove-certain-xml-attributes.adoc[Remove Specified XML 
 | 6
 a|
 * `!=`: Not equal to.
-* `~=`: Contains.
-* `==`: Equality operator that tries to coerce one value to the type of the
+* `~=`: Equality operator that tries to coerce one value to the type of the
 other when the types are different.
+* `==`: Equal to.
 
 | 7
 a|
